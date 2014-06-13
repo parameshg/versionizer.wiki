@@ -13,4 +13,4 @@ Versionizer, The Automatic Version Manager for .NET is a configuration managemen
 * ComVisible
 * Guid
 
-You can download the latest recommended stable release at http://bit.ly/versionizer
+You can download the latest recommended stable build at http://www.paramg.com/download/versionizer
