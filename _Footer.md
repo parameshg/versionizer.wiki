@@ -1,1 +1,1 @@
-This software, along with any associated source code and files, is licensed under [The MIT License (MIT)](http://www.paramg.com/licenses/MIT). For more information and/or support, contact [http://contact.paramg.com](http://contact.paramg.com).
+This software, along with any associated source code and files, is licensed under [The MIT License (MIT)](http://www.paramg.com/licenses/MIT). For more information and/or support, visit [http://contact.paramg.com](http://contact.paramg.com).
